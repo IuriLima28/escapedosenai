@@ -1,0 +1,85 @@
+
+#titulo{
+    text-align: center;
+}
+#subtitulo{
+    text-align: center;
+}
+#começar{
+    text-align: center;
+  color: rgb(0, 0, 0);
+  height: 50px;
+  width: 15%;
+  margin: 0 auto;
+  margin-left: 45%;
+  margin-top: 50px;
+  border: 200px;
+
+}
+
+
+#mapaContainer {
+    position: relative;
+    width: 100%;
+    max-width: 900px; /* aumentei o tamanho do mapa */
+    margin: auto;
+}
+
+#jogo{
+    display: none;
+}
+#mapa {
+    width: 100%;
+    height: auto; /* mantém proporção */
+    display: block;
+    border-radius: 5px;
+}
+
+/* estilo geral dos botões */
+#mapaContainer button {
+    position: absolute;
+    padding: 6px 12px;
+    cursor: pointer;
+}
+
+/* posições dos botões */
+#btnRio {
+    top: 50%;
+    left: 85%;
+}
+
+#btnBiblioteca {
+    top: 10%;
+    left: 60%;
+}
+
+#btnMecanica {
+    top: 5%;
+    left: 24%;
+}
+
+#btnPatio {
+    top: 30%;
+    left: 30%;
+}
+
+#btnPadaria {
+    top: 20%;
+    left: 45%;
+}
+
+#btnAutista {
+    top: 20%;
+    left: 5%;
+}
+
+#casaDouglas {
+    top: 90%;
+    left: 70%;
+}
+
+#btnAeroporto{
+    top: 40%;
+    left: 5%;
+
+}
