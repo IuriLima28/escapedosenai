@@ -18,8 +18,10 @@
     <div id="jogo">
         <div id="mapaContainer">
             <img id="mapa" src="mapa.jpg">
+
+            <div id="btnsMapa">
     
-            <button id="btnRio">Rio de Esgoto</button>
+            <button id="btnRio" onclick="rio()">Rio de Esgoto</button>
             <button id="btnBiblioteca">Biblioteca</button>
             <button id="btnMecanica">Sala da Mecanica</button>
             <button id="btnPatio">Pátio</button>
@@ -27,6 +29,30 @@
             <button id="btnAutista">Sala dos Autistas</button>
             <button id="casaDouglas">Chiqueiro do Douglas</button>
             <button id="btnAeroporto">Aeroporto</button>
+            </div>
+        </div>
+        <div id="rio">
+            <button id="voltar" onclick="voltar()">Voltar para o mapa</button>
+            <button id="nadar" onclick="nadar()">Nadar</button>
+                
+            </button>
+        </div>
+        <div id="ataqueCavalo" style="display:none; position:fixed; top:20%; left:50%; transform:translateX(-50%); background:#91231c; color:#000000; padding:20px; border-radius:10px; text-align:center; z-index:999;">
+            <img src="cavalo.png" style="width: 20%">
+
+            <h2>CAVALO ATAQUE! Vença dele ou MORRA</h2>
+            <p id="tempo">Tempo: 10</p>
+            <p id="resultado"></p>
+        
+            <button onclick="escolha('pedra')">Pedra</button>
+            <button onclick="escolha('papel')">Papel</button>
+            <button onclick="escolha('tesoura')">Tesoura</button>
+        
+        </div>
+        <div id="atributos">
+            <p id="statVida">HP: </p>
+            <p id="statDinheiro">Dinheiro: </p>
+            <p id="statFama">Fama: </p>
         </div>
     </div>
 </body>

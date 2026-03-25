@@ -17,6 +17,9 @@
 
 }
 
+button{
+    border-radius: 10px;
+}
 
 #mapaContainer {
     position: relative;
@@ -82,4 +85,21 @@
     top: 40%;
     left: 5%;
 
+}
+
+#voltar{
+    position: absolute; 
+    top:10px;         
+}
+
+#rio{
+    display: none;
+}
+
+#atributos{
+    margin: 0 auto;
+    width: 400px;
+    height: 85px;
+    background-color: aqua;
+    background-image: url(atributos.png);
 }
