@@ -7,13 +7,15 @@
     <link rel="stylesheet" href="style.css">
     <title>Document</title>
 </head>
+<script src="https://cdn.jsdelivr.net/npm/sweetalert2@11"></script>
+
 <body>
 
     <div id="inicio">
             <h1 id="titulo">ESCAPE DO SENAI SIMULATOR</h1>
             <h2 id="subtitulo">Um jogo feito por Gude-Games!</h2>
             <br>
-            <button id="começar" onclick="Começar()">JOGAR</button>
+            <button id="começar" onclick="comecar()">JOGAR</button>
     </div>
     <div id="jogo">
         <div id="mapaContainer">
@@ -49,12 +51,24 @@
             <button onclick="escolha('tesoura')">Tesoura</button>
         
         </div>
+        <div id="ataquePeixe">
+            <h3>CLIQUE ATÉ 30 ANTES DO PEIXE TE COMER</h3>
+            <img src="fish.png" style="height: 55%;">
+            <p id="relogioTempo">Tempo restante: </p>
+            <p id="quantidadeCliques">Cliques: 0</p>
+
+            <button onclick="contarClique()">Me clique!</button>
+        </div>
         <div id="atributos">
             <p id="statVida">HP: </p>
             <p id="statDinheiro">Dinheiro: </p>
             <p id="statFama">Fama: </p>
         </div>
+        <div id="itens">
+            <img id="volante" src="volante.png">
+        </div>
     </div>
+
 </body>
 
 <script src="script.js"></script>

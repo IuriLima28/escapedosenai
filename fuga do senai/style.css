@@ -103,3 +103,21 @@ button{
     background-color: aqua;
     background-image: url(atributos.png);
 }
+
+#ataquePeixe{
+    background-image: url('https://s7d2.scene7.com/is/image/PetSmart/5269048_alt1?fmt=webp&wid=400&hei=400');
+    height: 400px;
+    width: 400px;
+ text-align: center;
+ margin: 0 auto;
+ position:fixed; top:20%; 
+ left:50%; 
+ transform:translateX(-50%); 
+display: none;
+}
+
+#volante{
+    height: 80px;
+    display: none;
+}
+
